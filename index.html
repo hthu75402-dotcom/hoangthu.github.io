@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suri Beauty | Mỹ Phẩm Cao Cấp</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <style>
+        :root { --accent-color: #ff6b81; --bg-light: #fff5f6; }
+        body { background-color: #fdfdfd; }
+        .navbar-brand { font-weight: 800; color: var(--accent-color) !important; letter-spacing: 1px; }
+        .hero { 
+            background: linear-gradient(rgba(255,107,129,0.1), rgba(255,107,129,0.05)), 
+                        url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover; background-position: center; height: 400px; display: flex; align-items: center;
+        }
+        .card-product { border: none; border-radius: 15px; overflow: hidden; transition: 0.3s; height: 100%; }
+        .card-product:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.1); }
+        .price { color: var(--accent-color); font-weight: bold; font-size: 1.2rem; }
+        .category-badge { background: var(--bg-light); color: var(--accent-color); padding: 5px 15px; border-radius: 20px; font-size: 0.8rem; }
+        footer { background: #333; color: white; padding: 40px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">SURI BEAUTY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-link active">Trang Chủ</li>
+                    <li class="nav-link">Sản Phẩm</li>
+                    <li class="nav-link">Khuyến Mãi</li>
+                    <li class="nav-link">Liên Hệ</li>
+                    <li class="nav-link"><i class="bi bi-bag-heart"></i> (0)</li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero text-center w-100">
+        <div class="container">
+            <h1 class="display-3 fw-bold text-dark">Vẻ Đẹp Tỏa Sáng</h1>
+            <p class="fs-5 text-secondary">Khám phá bộ sưu tập mỹ phẩm thuần chay mới nhất 2026</p>
+            <a href="#shop" class="btn btn-danger btn-lg px-5 mt-3" style="border-radius: 30px; background-color: var(--accent-color);">Mua Ngay</a>
+        </div>
+    </header>
+
+    <main class="container my-5" id="shop">
+        <div class="d-flex justify-content-between align-items-center mb-4">
+            <h2 class="fw-bold">Sản phẩm bán chạy</h2>
+            <select class="form-select w-auto">
+                <option>Sắp xếp theo giá</option>
+                <option>Giá thấp đến cao</option>
+            </select>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="card card-product border shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=500&q=80" class="card-img p-3" alt="Son">
+                    <div class="card-body">
+                        <span class="category-badge">Trang điểm</span>
+                        <h5 class="card-title mt-2">Son Kem Lì Matte</h5>
+                        <p class="price">280.000đ</p>
+                        <button class="btn btn-outline-danger w-100 rounded-pill">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="card card-product border shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=500&q=80" class="card-img p-3" alt="Serum">
+                    <div class="card-body">
+                        <span class="category-badge">Skincare</span>
+                        <h5 class="card-title mt-2">Serum Vitamin C 20%</h5>
+                        <p class="price">550.000đ</p>
+                        <button class="btn btn-outline-danger w-100 rounded-pill">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="card card-product border shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1556229167-da31d27944a3?auto=format&fit=crop&w=500&q=80" class="card-img p-3" alt="KCN">
+                    <div class="card-body">
+                        <span class="category-badge">Skincare</span>
+                        <h5 class="card-title mt-2">Kem Chống Nắng SPF50+</h5>
+                        <p class="price">390.000đ</p>
+                        <button class="btn btn-outline-danger w-100 rounded-pill">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="card card-product border shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=500&q=80" class="card-img p-3" alt="Tẩy trang">
+                    <div class="card-body">
+                        <span class="category-badge">Làm sạch</span>
+                        <h5 class="card-title mt-2">Nước Tẩy Trang Micellar</h5>
+                        <p class="price">195.000đ</p>
+                        <button class="btn btn-outline-danger w-100 rounded-pill">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-6 text-center">
+                    <h2 class="fw-bold mb-4">Đăng ký nhận ưu đãi</h2>
+                    <div class="input-group mb-3 shadow-sm">
+                        <input type="text" class="form-control" placeholder="Email của bạn...">
+                        <button class="btn btn-danger px-4" type="button">Gửi ngay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <h4>SURI BEAUTY</h4>
+            <p>Địa chỉ: 123 Đường Mỹ Phẩm, Quận 1, TP. Hồ Chí Minh</p>
+            <div class="mb-3">
+                <i class="bi bi-facebook mx-2 fs-4"></i>
+                <i class="bi bi-instagram mx-2 fs-4"></i>
+                <i class="bi bi-tiktok mx-2 fs-4"></i>
+            </div>
+            <hr>
+            <small>Bài làm - Học sinh: Hoàng Ngọc Anh Thư - Lớp: 12A4</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
